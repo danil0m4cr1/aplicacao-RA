@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Montagem de motor elétrico · WebAR</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+</head>
+
+<body>
+  <video id="cam" autoplay playsinline muted hidden></video>
+  <canvas id="cv"></canvas>
+
+  <div id="ui">
+    <header>
+      <h1>Motor elétrico <small id="modeTag">Visualização 3D</small></h1>
+    </header>
+
+    <div id="hint"></div>
+
+    <section id="steps">
+      <p id="stepTxt"></p>
+      <div class="row">
+        <button id="prev" aria-label="Passo anterior">◀</button>
+        <button id="auto" class="main">Reproduzir montagem</button>
+        <button id="next" aria-label="Próximo passo">▶</button>
+      </div>
+    </section>
+
+    <nav>
+      <button id="bCam">Câmera</button>
+      <button id="b3D" class="on">3D</button>
+      <button id="bArrows" class="on">Setas</button>
+    </nav>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
